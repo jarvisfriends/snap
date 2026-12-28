@@ -1,6 +1,34 @@
 {
   "dark": [
     {
+      "id": "alx_pro_dark",
+      "display": "AlxPro Dark",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "atom_one_dark",
+      "display": "Atom One Dark",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "barbenheimer_bunker",
+      "display": "Barbenheimer Bunker",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "barbenheimer_nuclear_sunrise",
+      "display": "Barbenheimer Nuclear Sunrise",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
       "id": "brogrammer",
       "display": "Brogrammer",
       "pass_ratio": 1,
@@ -8,50 +36,22 @@
       "total_count": 14
     },
     {
-      "id": "cyber_cube",
-      "display": "Cyber Cube",
+      "id": "callie",
+      "display": "Callie",
       "pass_ratio": 1,
       "pass_count": 14,
       "total_count": 14
     },
     {
-      "id": "dimmed_monokai",
-      "display": "DimmedMonokai",
+      "id": "catthode",
+      "display": "Catthode",
       "pass_ratio": 1,
       "pass_count": 14,
       "total_count": 14
     },
     {
-      "id": "gruvbox_dark_hard",
-      "display": "GruvboxDarkHard",
-      "pass_ratio": 1,
-      "pass_count": 14,
-      "total_count": 14
-    },
-    {
-      "id": "guezwhoz",
-      "display": "Guezwhoz",
-      "pass_ratio": 1,
-      "pass_count": 14,
-      "total_count": 14
-    },
-    {
-      "id": "harper",
-      "display": "Harper",
-      "pass_ratio": 1,
-      "pass_count": 14,
-      "total_count": 14
-    },
-    {
-      "id": "hivacruz",
-      "display": "Hivacruz",
-      "pass_ratio": 1,
-      "pass_count": 14,
-      "total_count": 14
-    },
-    {
-      "id": "hopscotch",
-      "display": "Hopscotch",
+      "id": "cutie_pro",
+      "display": "Cutie Pro",
       "pass_ratio": 1,
       "pass_count": 14,
       "total_count": 14
@@ -59,59 +59,59 @@
   ],
   "light": [
     {
-      "id": "terminal_basic",
-      "display": "Terminal Basic",
+      "id": "nephrite_mint",
+      "display": "Nephrite Mint",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "sequoia_monochrome_light",
+      "display": "Sequoia Monochrome Light",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "x_london",
+      "display": "X London",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "x_madrid",
+      "display": "X Madrid",
+      "pass_ratio": 1,
+      "pass_count": 14,
+      "total_count": 14
+    },
+    {
+      "id": "alx_pro_light",
+      "display": "AlxPro Light",
       "pass_ratio": 0.8571428571428571,
       "pass_count": 12,
       "total_count": 14
     },
     {
-      "id": "alabaster",
-      "display": "Alabaster",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
+      "id": "grok_day",
+      "display": "Grok Day",
+      "pass_ratio": 0.8571428571428571,
+      "pass_count": 12,
       "total_count": 14
     },
     {
-      "id": "gruvbox_light",
-      "display": "Gruvbox Light",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
+      "id": "kanso_pearl",
+      "display": "Kanso Pearl",
+      "pass_ratio": 0.8571428571428571,
+      "pass_count": 12,
       "total_count": 14
     },
     {
-      "id": "neobones_light",
-      "display": "neobones_light",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
-      "total_count": 14
-    },
-    {
-      "id": "vimbones",
-      "display": "vimbones",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
-      "total_count": 14
-    },
-    {
-      "id": "zenbones",
-      "display": "zenbones",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
-      "total_count": 14
-    },
-    {
-      "id": "zenbones_light",
-      "display": "zenbones_light",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
-      "total_count": 14
-    },
-    {
-      "id": "zenwritten_light",
-      "display": "zenwritten_light",
-      "pass_ratio": 0.7857142857142857,
-      "pass_count": 11,
+      "id": "letterpress",
+      "display": "Letterpress",
+      "pass_ratio": 0.8571428571428571,
+      "pass_count": 12,
       "total_count": 14
     }
   ]
